@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#130d13">
+<title>Sweeky & Anu's Love OS</title>
+<style>
+:root{--pink:#ff78b7;--hot:#ff4fa3;--ink:#130d13;--glass:rgba(28,18,29,.78);--line:rgba(255,255,255,.13);--muted:#c9b9c7}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;color:#fff;font-family:Inter,"Segoe UI",system-ui,sans-serif;background:#130d13;overflow:hidden}
+.wallpaper{position:fixed;inset:0;background:radial-gradient(ellipse at 75% 18%,rgba(255,91,168,.38),transparent 35%),radial-gradient(ellipse at 18% 85%,rgba(135,40,100,.36),transparent 38%),linear-gradient(135deg,#100b12,#261323 55%,#100b12)}
+.wallpaper:after{content:"";position:absolute;inset:0;opacity:.15;background-image:linear-gradient(45deg,transparent 48%,#fff 49%,transparent 50%);background-size:34px 34px;mask-image:linear-gradient(90deg,transparent,#000)}
+.desktop{position:relative;height:100svh;padding:22px 16px 90px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.brand{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#ffd4e9;background:#ffffff12;border:1px solid var(--line);padding:9px 12px;border-radius:99px;backdrop-filter:blur(14px)}
+.welcome{margin-top:auto;margin-bottom:auto;max-width:650px;padding:20px 4px}
+.eyebrow{color:#ffb7d8;letter-spacing:.18em;text-transform:uppercase;font-size:11px;font-weight:700}
+h1{font-size:clamp(34px,9vw,66px);line-height:.98;letter-spacing:-.055em;margin:12px 0}
+h1 span{color:var(--pink)}.sub{color:#e4d5e1;max-width:430px;line-height:1.6;font-size:14px}
+.icons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(100%,520px)}
+.app{border:1px solid var(--line);background:#ffffff0d;color:white;border-radius:18px;padding:13px 8px;min-height:94px;text-align:center;cursor:pointer;backdrop-filter:blur(12px);transition:.18s}
+.app:active{transform:scale(.96)}.app .emoji{font-size:25px;display:block;margin-bottom:8px}.app span:last-child{font-size:11px;color:#f8e8f1}
+.taskbar{position:fixed;bottom:12px;left:12px;right:12px;min-height:62px;border:1px solid #ffffff22;background:rgba(22,14,23,.82);backdrop-filter:blur(24px);border-radius:22px;display:flex;align-items:center;justify-content:center;gap:18px;padding:10px;box-shadow:0 12px 40px #0006}
+.start{width:42px;height:42px;border:0;border-radius:14px;background:linear-gradient(135deg,#ff8cc4,#ff4fa3);color:#210d19;font-size:20px;cursor:pointer}
+.tasklabel{font-size:11px;color:#e9dce6}.clock{margin-left:auto;text-align:right;font-size:11px;color:#f7ddeb;line-height:1.4}
+.window{display:none;position:fixed;z-index:5;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,560px);max-height:76svh;overflow:auto;border:1px solid #ffffff26;border-radius:22px;background:rgba(24,15,25,.94);backdrop-filter:blur(28px);box-shadow:0 25px 90px #0009}
+.window.open{display:block;animation:pop .18s ease-out}@keyframes pop{from{opacity:0;transform:translate(-50%,-47%) scale(.97)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.winbar{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;background:#ffffff0b;border-bottom:1px solid var(--line);font-size:13px;font-weight:650}
+.close{border:0;color:#fff;background:#ffffff18;border-radius:9px;width:30px;height:30px;font-size:18px;cursor:pointer}
+.content{padding:20px;line-height:1.6;color:#eadce6;font-size:14px}.content h2{font-size:24px;color:#fff;margin:0 0 8px}.muted{color:var(--muted)}.pill{display:inline-block;border:1px solid #ff8ac455;color:#ffc3df;border-radius:99px;padding:5px 10px;font-size:11px;margin:4px 4px 4px 0}
+.startmenu{display:none;position:fixed;z-index:8;bottom:84px;left:50%;transform:translateX(-50%);width:min(92vw,380px);padding:18px;border-radius:24px;background:rgba(27,17,29,.96);border:1px solid var(--line);backdrop-filter:blur(25px);box-shadow:0 20px 70px #0009}
+.startmenu.open{display:block}.startgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.startgrid button{background:#ffffff0c;color:white;border:1px solid var(--line);border-radius:13px;padding:12px 4px;font-size:11px}
+.toast{position:fixed;z-index:10;top:18px;left:50%;transform:translateX(-50%);background:#2b1728;border:1px solid #ff78b766;padding:10px 15px;border-radius:99px;font-size:12px;display:none}
+@media(min-width:650px){.desktop{padding:28px 34px 100px}.icons{grid-template-columns:repeat(4,110px)}.app{min-height:105px}.welcome{margin-left:4vw}.taskbar{left:50%;right:auto;transform:translateX(-50%);width:min(440px,90vw)}}
+</style>
+</head>
+<body>
+<div class="wallpaper"></div>
+<main class="desktop">
+  <div class="brand">♡ SWEeky & ANU · PRIVATE OS</div>
+  <section class="welcome">
+    <div class="eyebrow">A little universe for two</div>
+    <h1>Welcome to<br><span>our world.</span></h1>
+    <p class="sub">Two people. One story. 269 kilometres between us, and a whole universe of memories in here.</p>
+    <div class="pill">♡ made with love</div><div class="pill">System status: together</div>
+  </section>
+  <section class="icons" aria-label="Desktop apps">
+    <button class="app" onclick="openApp('memories')"><span class="emoji">🗂️</span><span>Memories.exe</span></button>
+    <button class="app" onclick="openApp('gallery')"><span class="emoji">🖼️</span><span>Our Gallery</span></button>
+    <button class="app" onclick="openApp('messages')"><span class="emoji">💌</span><span>Secret Messages</span></button>
+    <button class="app" onclick="openApp('arcade')"><span class="emoji">🎮</span><span>Love Arcade</span></button>
+    <button class="app" onclick="openApp('distance')"><span class="emoji">🌍</span><span>269km.exe</span></button>
+    <button class="app" onclick="openApp('future')"><span class="emoji">⏳</span><span>Future.exe</span></button>
+  </section>
+</main>
+<nav class="taskbar">
+  <button class="start" aria-label="Open start menu" onclick="toggleStart()">⊞</button>
+  <span class="tasklabel">Sweeky & Anu's Love OS</span>
+  <div class="clock"><div id="time">12:00</div><div id="date">♡ online</div></div>
+</nav>
+<div class="startmenu" id="startmenu">
+  <strong>♡ Start</strong><div class="muted" style="font-size:12px;margin-top:4px">Your favourite little corner of the internet.</div>
+  <div class="startgrid">
+    <button onclick="openApp('memories')">🗂️ Memories</button><button onclick="openApp('gallery')">🖼️ Gallery</button><button onclick="openApp('messages')">💌 Messages</button>
+    <button onclick="openApp('arcade')">🎮 Arcade</button><button onclick="openApp('distance')">🌍 Distance</button><button onclick="openApp('future')">⏳ Future</button>
+  </div>
+</div>
+<div class="window" id="window">
+  <div class="winbar"><span id="winTitle">App</span><button class="close" onclick="closeApp()" aria-label="Close">×</button></div>
+  <div class="content" id="winContent"></div>
+</div>
+<div class="toast" id="toast">♡ Welcome home</div>
+<script>
+const pages={
+ memories:['Memories.exe',`<h2>Our story, in little moments.</h2><p>Every ordinary day became a memory worth keeping.</p><p class="muted">This space is ready for your firsts, funniest moments, favourite chats and unforgettable days.</p><span class="pill">First hello</span><span class="pill">Favourite memory</span><span class="pill">The silly moments</span>`],
+ gallery:['Our Gallery',`<h2>Little snapshots.</h2><p>Add your favourite photos here in the next build. We'll turn this into a private gallery with a lovely photo-viewer.</p><p class="muted">Gallery is waiting for your pictures 📷</p>`],
+ messages:['Secret Messages',`<h2>A message just for you.</h2><p>In a world full of tabs, notifications and noise, you're still my favourite place to return to.</p><p class="muted">We'll add secret notes and unlockable messages here.</p>`],
+ arcade:['Love Arcade',`<h2>Player 1: Sweeky<br>Player 2: Anu</h2><p>Mini-games are loading…</p><p class="muted">Next up: a relationship quiz, memory match and a tiny surprise level.</p><span class="pill">2 players · 1 team</span>`],
+ distance:['269km.exe',`<h2>269 kilometres.</h2><p>Different places. One shared story.</p><p class="muted">Distance is a number. The effort, calls and memories are the real story.</p><div style="font-size:38px;font-weight:800;color:#ff8fc5;margin-top:12px">269 <small style="font-size:14px">KM</small></div>`],
+ future:['Future.exe',`<h2>To our future selves…</h2><p>May we keep finding reasons to laugh, keep choosing patience, and keep making memories we haven't even imagined yet.</p><p class="muted">A letter from today, saved for a future anniversary.</p>`]
+};
+function openApp(key){document.getElementById('startmenu').classList.remove('open');document.getElementById('winTitle').textContent=pages[key][0];document.getElementById('winContent').innerHTML=pages[key][1];document.getElementById('window').classList.add('open')}
+function closeApp(){document.getElementById('window').classList.remove('open')}
+function toggleStart(){document.getElementById('startmenu').classList.toggle('open')}
+function tick(){const d=new Date();document.getElementById('time').textContent=d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});document.getElementById('date').textContent=d.toLocaleDateString([], {day:'2-digit',month:'short'})+' · ♡ online'}
+tick();setInterval(tick,30000);
+setTimeout(()=>{const t=document.getElementById('toast');t.style.display='block';setTimeout(()=>t.style.display='none',2400)},700);
+</script>
+</body>
+</html>
